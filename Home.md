@@ -1,1 +1,1 @@
-Welcome to the pspdfkit-flutter wiki!
+- [How to Release](https://github.com/PSPDFKit/pspdfkit-flutter/wiki/How-to-Release).
